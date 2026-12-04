@@ -11,7 +11,7 @@
 > - Fixed: New Tab buttons are styled again
 > - Fixed: Removed leftover styling from older Obsidian's new tabs
 > - Fixed: New tab buttons hotkeys highlight is styled
----
+> ---
 > - Phone Fix: Navbar sizing
 > - Phone Fix: Backlink Buttons returned to their correct location, removed previous theme fix that caused this change.
 > - Phone Fix: Tab header changer further to the side
