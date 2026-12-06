@@ -2,8 +2,9 @@
 name: Desktop Bug Report
 about: Create a report to help me improve this theme
 title: "[Desktop Bug]"
-labels: Desktop Bug
+labels: ''
 assignees: ''
+type: Desktop Bug
 
 ---
 

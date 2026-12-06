@@ -4,6 +4,8 @@ about: Report any Issues with Theme Font
 title: "[Font]"
 labels: Font
 assignees: ''
+type: Desktop Bug
+
 ---
 
 **Describe the bug**

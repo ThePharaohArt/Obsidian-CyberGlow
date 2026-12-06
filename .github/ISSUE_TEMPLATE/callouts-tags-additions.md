@@ -4,6 +4,7 @@ about: Suggest ideas for additional Callouts that you'd like to see included
 title: "[Callouts/Tags Suggestion]"
 labels: Callouts Addition
 assignees: ''
+type: Feature
 
 ---
 

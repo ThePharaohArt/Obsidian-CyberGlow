@@ -2,8 +2,9 @@
 name: Mobile Bug Report
 about: Create a report to help me improve this theme
 title: "[Mobile Bug]"
-labels: Mobile Bug
+labels: ''
 assignees: ''
+type: Mobile Bug
 
 ---
 
