@@ -3,7 +3,7 @@ name: Font Issue Report
 about: Report any Issues with Theme Font
 title: "[Font]"
 labels: Font
-assignees: ''
+assignees: ThePharaohArt
 type: Desktop Bug
 
 ---

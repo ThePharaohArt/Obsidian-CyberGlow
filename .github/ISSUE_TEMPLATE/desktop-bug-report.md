@@ -3,7 +3,7 @@ name: Desktop Bug Report
 about: Create a report to help me improve this theme
 title: "[Desktop Bug]"
 labels: ''
-assignees: ''
+assignees: ThePharaohArt
 type: Desktop Bug
 
 ---

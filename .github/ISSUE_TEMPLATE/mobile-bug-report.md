@@ -3,7 +3,7 @@ name: Mobile Bug Report
 about: Create a report to help me improve this theme
 title: "[Mobile Bug]"
 labels: ''
-assignees: ''
+assignees: ThePharaohArt
 type: Mobile Bug
 
 ---
